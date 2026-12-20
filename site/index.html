@@ -73,6 +73,8 @@
   .link:hover { background-size: 0 1px; background-position: 100% 100%; }
   .link::after { content: "↗"; }
   .link.down::after { content: "↓"; }
+  .link.next::after { content: "→"; }
+  .actions .links { display: inline-flex; flex-wrap: nowrap; align-items: baseline; gap: 22px; white-space: nowrap; }
 
   /* 머리띠 */
   .mast {
@@ -285,7 +287,10 @@
       <p class="note" data-i18n="disclaimer">활협전은 Obb Studio의 게임이며, 이 모드는 공식이 아닌 비공식 팬 모드임을 밝힙니다.</p>
       <div class="actions">
         <a class="btn" href="https://github.com/haryeongseo-mod/HaRyeongSeoEnhanced/releases/latest/download/HRS-Installer.exe" data-i18n="dlInstaller">설치기 받기</a>
-        <a class="link down" href="#download" data-i18n="otherWays">다른 방법으로 받기</a>
+        <span class="links">
+          <a class="link down" href="#download" data-i18n="otherWays">다른 방법으로 받기</a>
+          <a class="link next" id="guideLink" href="guide/" data-i18n="navGuide">이벤트 공략</a>
+        </span>
       </div>
     </div>
     <div class="folio"><span class="label">P. 01</span><a class="label" href="#download" style="text-decoration:none"><span data-i18n="scroll">아래로</span> ↓</a></div>
@@ -453,6 +458,7 @@ const T = {
   ko: {
     title: "하령서 비공식 업데이트 모드",
     navDownload: "내려받기",
+    navGuide: "이벤트 공략",
     heroName: "하령서",
     hanja: "夏靈犀",
     hanjaSub: "하령서",
@@ -511,6 +517,7 @@ const T = {
   "zh-CN": {
     title: "夏灵犀非官方更新模组",
     navDownload: "下载",
+    navGuide: "事件攻略",
     heroName: "夏灵犀",
     hanja: "夏灵犀",
     hanjaSub: "活侠传",
@@ -569,6 +576,7 @@ const T = {
   "zh-TW": {
     title: "夏靈犀非官方更新模組",
     navDownload: "下載",
+    navGuide: "事件攻略",
     heroName: "夏靈犀",
     hanja: "夏靈犀",
     hanjaSub: "活俠傳",
@@ -627,6 +635,7 @@ const T = {
   ja: {
     title: "夏霊犀 非公式アップデートMOD",
     navDownload: "ダウンロード",
+    navGuide: "イベント攻略",
     heroName: "夏霊犀",
     hanja: "夏霊犀",
     hanjaSub: "活侠伝",
@@ -733,6 +742,7 @@ function apply(lang) {
   document.getElementById("fig").src = src;
   buildTicker(t);
   document.querySelectorAll(".lang button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === lang)));
+  document.getElementById("guideLink").href = lang === "ko" ? "guide/" : "guide/" + lang + "/";
   if (release) {
     document.getElementById("vol").textContent = "Issue " + release.tag_name;
     document.getElementById("ver").textContent = release.tag_name;
