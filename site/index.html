@@ -13,7 +13,7 @@
 <meta name="twitter:image" content="https://haryeongseo-mod.github.io/HaRyeongSeoEnhanced/readme-banner.ko.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;900&family=Noto+Serif+SC:wght@400;600;900&family=Noto+Serif+TC:wght@400;600;900&family=Noto+Serif+JP:wght@400;600;900&family=Noto+Sans+SC:wght@400;500&family=Noto+Sans+TC:wght@400;500&family=Noto+Sans+JP:wght@400;500&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;900&family=Noto+Serif+SC:wght@400;600;900&family=Noto+Serif+TC:wght@400;600;900&family=Noto+Serif+JP:wght@400;600;900&family=Noto+Sans+SC:wght@400;500&family=Noto+Sans+TC:wght@400;500&family=Noto+Sans+JP:wght@400;500&family=Noto+Serif:wght@400;600;900&family=Noto+Sans:wght@400;500&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <script>document.documentElement.classList.add("js")</script>
 <style>
@@ -47,6 +47,7 @@
   html[lang="zh-TW"] { --serif: "Noto Serif TC", "Noto Serif KR", serif; --sans: "Noto Sans TC", "Pretendard Variable", system-ui, sans-serif; }
   html[lang="zh-CN"] body, html[lang="zh-TW"] body, html[lang="ja"] body { word-break: normal; line-break: strict; }
   html[lang="ja"] { --serif: "Noto Serif JP", "Noto Serif KR", serif; --sans: "Noto Sans JP", "Pretendard Variable", system-ui, sans-serif; }
+  html[lang="vi"] { --serif: "Noto Serif", "Noto Serif TC", "Noto Serif KR", serif; --sans: "Noto Sans", "Pretendard Variable", "Noto Sans TC", system-ui, sans-serif; }
 
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
@@ -250,7 +251,8 @@
     .dark .sec { padding-top: 90px; padding-bottom: 90px; }
   }
   @media (max-width: 520px) {
-    .lang { gap: 10px; }
+    .lang { gap: 8px; }
+    .lang button { font-size: 11.5px; }
     .steps { grid-template-columns: 1fr; }
     .entry { grid-template-columns: 1fr; }
     .entry .go { display: none; }
@@ -268,6 +270,7 @@
       <button type="button" data-lang="zh-CN">简体中文</button>
       <button type="button" data-lang="zh-TW">繁體中文</button>
       <button type="button" data-lang="ja">日本語</button>
+      <button type="button" data-lang="vi">Tiếng Việt</button>
     </nav>
     <a class="cta" href="#download" data-i18n="navDownload">내려받기</a>
   </div>
@@ -690,6 +693,66 @@ const T = {
     ai3: "原作のストーリーはすべてゲーム内にそのまま残っており、本MODは夏霊犀に関するストーリーを追加します。",
     ai4: "制作会社から要請があった場合は、内容の修正や配布の停止を行うことがあります。",
     ticker: ["夏霊犀", "非公式アップデートMOD"]
+  },
+  vi: {
+    // Chưa có ảnh bìa tiếng Việt nên tạm dùng ảnh tiếng Hàn. Có readme-banner.vi.jpg thì bỏ dòng banner này.
+    banner: "ko",
+    title: "Mod cập nhật không chính thức Hạ Linh Tê",
+    navDownload: "Tải về",
+    heroName: "Hạ Linh Tê",
+    hanja: "Hạ Linh Tê",
+    hanjaSub: "Hoạt Hiệp Truyện",
+    roman: "Hạ Linh Tê",
+    heroSub: "Mod làm phong phú thêm câu chuyện của Hạ Linh Tê.",
+    lead: "Cập nhật không chính thức Hạ Linh Tê",
+    disclaimer: "“Hoạt Hiệp Truyện” là trò chơi của Obb Studio. Xin nói rõ: mod này không phải sản phẩm chính thức mà là mod fan không chính thức.",
+    dlInstaller: "Tải trình cài đặt",
+    otherWays: "Cách tải khác",
+    scroll: "Cuộn xuống",
+    released: "Phát hành",
+    hDownload: "Tải về",
+    recommended: "Khuyên dùng",
+    dlInstallerSub: "Chạy lên sẽ tự động tải và cài phiên bản mới nhất. Từ lần sau chỉ cần chạy lại là được cập nhật.",
+    entInstaller: "Dùng trình cài đặt",
+    entZip: "Tải tệp zip",
+    fullFiles: "Toàn bộ tệp",
+    zipDesc: "Dùng khi mạng chậm hoặc trình cài đặt không tải được. Hãy giải nén toàn bộ rồi chạy “하령서 모드 설치기.exe” bên trong.",
+    allReleases: "Các phiên bản cũ",
+    notes: "Nội dung thay đổi của phiên bản này (tiếng Hàn)",
+    hFeatures: "Nội dung mod",
+    f1: "Khoảng 550.000 chữ cốt truyện riêng và tuyến kết duyên để làm quen và thắt chặt duyên phận với Hạ Linh Tê",
+    f2: "Trận chiến mới, bối cảnh chiến đấu mới và kỹ năng quần chiến",
+    f3: "Võ học bí kíp, vật phẩm và kỹ năng độc quyền mới",
+    f4: "Nhân vật mới, biểu cảm mới, v.v.",
+    hInstall: "Cài đặt",
+    i1: "Tải trình cài đặt <code>HRS-Installer.exe</code>.",
+    i2: "Tắt “Hoạt Hiệp Truyện” rồi chạy trình cài đặt.",
+    i3: "Xác nhận thư mục game rồi bấm “Cài đặt”. Trình cài đặt sẽ tự động tải và cài phiên bản mới nhất.",
+    i4: "Khởi động game.",
+    t0: "Mặc định trình cài đặt hiển thị tiếng Hàn. Có thể đổi ngôn ngữ ở mục “언어 / Language” góc trên bên phải cửa sổ.",
+    t2: "Nếu xuất hiện thông báo “Windows đã bảo vệ PC của bạn”, hãy bấm “Thông tin thêm”, sau đó bấm “Vẫn chạy”. Nếu có thông báo không thể ghi vào thư mục game, hãy bấm chuột phải vào trình cài đặt và chọn “Chạy với tư cách quản trị viên”.",
+    hNotes: "Lưu ý",
+    hUpdate: "Cập nhật và gỡ cài đặt",
+    u1: "Cập nhật: chạy lại trình cài đặt và bấm “Cập nhật”.",
+    u2: "Gỡ cài đặt: bấm “Gỡ cài đặt” trong trình cài đặt. Tệp lưu game (save) sẽ không bị xóa.",
+    hBefore: "Trước khi bắt đầu",
+    n1: "Mod hỗ trợ tiếng Hàn, tiếng Trung giản thể, tiếng Trung phồn thể và tiếng Nhật, tự động chuyển theo ngôn ngữ của game.",
+    n2: "Mod có quy mô lớn, dùng chung với các mod khác có thể phát sinh sự cố. Những mod khác được chọn trong trình cài đặt sẽ bị chuyển vào Thùng rác khi cài đặt.",
+    n4: "",
+    n3: "Nên bắt đầu một ván chơi mới.",
+    hTips: "Gợi ý khi chơi",
+    tips: "1. Tháng Sáu năm thứ nhất, đến nhà bếp<br>2. Sau đó đi làm thêm ở hậu sơn<br>3. Đến Không Động Phái du học",
+    tipEnd: "Chơi theo thứ tự này là có thể trải nghiệm tuyến truyện Hạ Linh Tê!",
+    hHelp: "Khi gặp sự cố",
+    help: "Vui lòng để lại phản hồi tại GitHub Issues. Đính kèm tệp <code>BepInEx\\LogOutput.log</code> trong thư mục game sẽ giúp tìm nguyên nhân dễ dàng hơn rất nhiều.",
+    footer1: "“Hoạt Hiệp Truyện” là trò chơi của Obb Studio. Mod này là mod fan không chính thức.",
+    footerAi: "Mã nguồn và tài nguyên thiết kế của mod có sự hỗ trợ của AI trong quá trình làm.",
+    hAi: "Về việc sử dụng AI",
+    ai1: "Mod này có sử dụng AI trong việc viết mã và làm một phần hình ảnh, video.",
+    ai2: "Hình ảnh, âm nhạc và lời thoại của game gốc không bị thay thế bằng nội dung do AI tạo ra.",
+    ai3: "Toàn bộ nội dung cốt truyện gốc vẫn được giữ nguyên trong game; mod chỉ bổ sung cốt truyện mới liên quan đến Hạ Linh Tê.",
+    ai4: "Nếu phía nhà sản xuất yêu cầu, nội dung có thể được chỉnh sửa hoặc ngừng phát hành.",
+    ticker: ["Hạ Linh Tê", "Mod cập nhật không chính thức"]
   }
 };
 
@@ -700,19 +763,21 @@ function isZhTW(code) {
 }
 
 function pickLang() {
-  // 주소로 언어 지정: ?lang=ja, ?lang=zh-CN, ?lang=zh-TW, ?lang=ko (대소문자와 zh, cn, tw, jp, kr 같은 줄임도 받는다)
+  // 주소로 언어 지정: ?lang=ja, ?lang=zh-CN, ?lang=zh-TW, ?lang=ko, ?lang=vi (대소문자와 zh, cn, tw, jp, kr, vn 같은 줄임도 받는다)
   const q = (new URLSearchParams(location.search).get("lang") || "").toLowerCase();
   if (q) {
     if (q === "tw" || q === "hk" || q === "tc" || (q.startsWith("zh") && isZhTW(q))) return "zh-TW";
     if (q.startsWith("zh") || q === "cn") return "zh-CN";
     if (q.startsWith("ja") || q === "jp") return "ja";
     if (q.startsWith("ko") || q === "kr") return "ko";
+    if (q.startsWith("vi") || q === "vn") return "vi";
   }
   const saved = localStorage.getItem("hrs-lang");
   if (saved && T[saved]) return saved;
   const nav = (navigator.language || "ko").toLowerCase();
   if (nav.startsWith("zh")) return isZhTW(nav) ? "zh-TW" : "zh-CN";
   if (nav.startsWith("ja")) return "ja";
+  if (nav.startsWith("vi")) return "vi";
   return "ko";
 }
 
@@ -736,7 +801,7 @@ function apply(lang) {
     el.innerHTML = v;
     if (el.dataset.i18n === "t0" || el.dataset.i18n === "n4") el.hidden = !v;
   });
-  const src = "readme-banner." + lang + ".jpg";
+  const src = "readme-banner." + (t.banner || lang) + ".jpg";
   const banner = document.getElementById("banner");
   banner.src = src; banner.alt = t.heroName;
   document.getElementById("fig").src = src;
