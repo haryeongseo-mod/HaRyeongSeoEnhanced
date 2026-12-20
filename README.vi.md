@@ -18,14 +18,14 @@ Mod làm phong phú thêm câu chuyện của Hạ Linh Tê.
 
 ## Cài đặt
 
-1. Tải `HRS-Installer.exe` tại trang [phiên bản mới nhất](https://github.com/haryeongseo-mod/HaRyeongSeoEnhanced/releases/latest).
+1. Tải trình cài đặt tiếng Việt `HRS-Installer-VI.exe` tại trang [phiên bản mới nhất](https://github.com/haryeongseo-mod/HaRyeongSeoEnhanced/releases/latest).
 2. Tắt "Hoạt Hiệp Truyện" rồi chạy trình cài đặt.
 3. Xác nhận thư mục game rồi bấm "Cài đặt". Trình cài đặt sẽ tự động tải và cài phiên bản mới nhất.
 4. Khởi động game.
 
-Mặc định trình cài đặt hiển thị tiếng Hàn. Ở góc trên bên phải cửa sổ, chọn "언어 / Language" rồi chọn "简体中文" hoặc "繁體中文" để đổi ngôn ngữ.
+Đây là trình cài đặt dành riêng cho tiếng Việt: giao diện hiển thị tiếng Việt, và khi cài đặt, ngôn ngữ của mod sẽ được đặt sang tiếng Việt (`Language = vi` trong `BepInEx\config\hrs.modlocale.cfg`). Bản Việt hóa của game ghi đè lên mục ngôn ngữ phồn thể, nên mod không tự nhận ra tiếng Việt.
 
-Nếu mạng chậm hoặc trình cài đặt không tải được, hãy tải `HaRyeongSeoEnhanced.zip` ở cùng trang, **giải nén toàn bộ** rồi chạy "하령서 모드 설치기.exe" bên trong.
+Nếu mạng chậm hoặc trình cài đặt không tải được, hãy tải `HaRyeongSeoEnhanced.zip` ở cùng trang, **giải nén toàn bộ** rồi chạy "하령서 모드 설치기.exe" bên trong. Cách này không tự đặt ngôn ngữ của mod; sau khi chạy game một lần, hãy mở `BepInEx\config\hrs.modlocale.cfg` và sửa thành `Language = vi`.
 
 Nếu xuất hiện thông báo "Windows đã bảo vệ PC của bạn", hãy bấm "Thông tin thêm", sau đó bấm "Vẫn chạy". Nếu có thông báo không thể ghi vào thư mục game, hãy bấm chuột phải vào trình cài đặt và chọn "Chạy với tư cách quản trị viên".
 

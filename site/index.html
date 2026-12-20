@@ -75,6 +75,7 @@
   .link::after { content: "↗"; }
   .link.down::after { content: "↓"; }
   .link.next::after { content: "→"; }
+  .link[hidden] { display: none; }
   .actions .links { display: inline-flex; flex-wrap: nowrap; align-items: baseline; gap: 22px; white-space: nowrap; }
 
   /* 머리띠 */
@@ -289,7 +290,7 @@
       <p class="sub" data-i18n="heroSub">하령서의 이야기를 더 풍부하게 하는 모드입니다.</p>
       <p class="note" data-i18n="disclaimer">활협전은 Obb Studio의 게임이며, 이 모드는 공식이 아닌 비공식 팬 모드임을 밝힙니다.</p>
       <div class="actions">
-        <a class="btn" href="https://github.com/haryeongseo-mod/HaRyeongSeoEnhanced/releases/latest/download/HRS-Installer.exe" data-i18n="dlInstaller">설치기 받기</a>
+        <a class="btn" data-installer href="https://github.com/haryeongseo-mod/HaRyeongSeoEnhanced/releases/latest/download/HRS-Installer.exe" data-i18n="dlInstaller">설치기 받기</a>
         <span class="links">
           <a class="link down" href="#download" data-i18n="otherWays">다른 방법으로 받기</a>
           <a class="link next" id="guideLink" href="guide/" data-i18n="navGuide">이벤트 공략</a>
@@ -312,7 +313,7 @@
     <p class="label ver"><span id="ver"></span> <span id="verdate"></span></p>
   </div>
   <div class="sec-body rv">
-    <a class="entry" href="https://github.com/haryeongseo-mod/HaRyeongSeoEnhanced/releases/latest/download/HRS-Installer.exe">
+    <a class="entry" data-installer href="https://github.com/haryeongseo-mod/HaRyeongSeoEnhanced/releases/latest/download/HRS-Installer.exe">
       <span class="top"><span class="label pick" data-i18n="recommended">권장</span><span class="label">EXE</span></span>
       <span class="name" data-i18n="entInstaller">인스톨러 사용</span>
       <span class="go">↓</span>
@@ -716,7 +717,7 @@ const T = {
     entInstaller: "Dùng trình cài đặt",
     entZip: "Tải tệp zip",
     fullFiles: "Toàn bộ tệp",
-    zipDesc: "Dùng khi mạng chậm hoặc trình cài đặt không tải được. Hãy giải nén toàn bộ rồi chạy “하령서 모드 설치기.exe” bên trong.",
+    zipDesc: "Dùng khi mạng chậm hoặc trình cài đặt không tải được. Hãy giải nén toàn bộ rồi chạy “하령서 모드 설치기.exe” bên trong. Cách này không tự đặt ngôn ngữ của mod; sau khi chạy game một lần, hãy mở <code>BepInEx\\config\\hrs.modlocale.cfg</code> và sửa thành <code>Language = vi</code>.",
     allReleases: "Các phiên bản cũ",
     notes: "Nội dung thay đổi của phiên bản này (tiếng Hàn)",
     hFeatures: "Nội dung mod",
@@ -725,18 +726,18 @@ const T = {
     f3: "Võ học bí kíp, vật phẩm và kỹ năng độc quyền mới",
     f4: "Nhân vật mới, biểu cảm mới, v.v.",
     hInstall: "Cài đặt",
-    i1: "Tải trình cài đặt <code>HRS-Installer.exe</code>.",
+    i1: "Tải trình cài đặt tiếng Việt <code>HRS-Installer-VI.exe</code>.",
     i2: "Tắt “Hoạt Hiệp Truyện” rồi chạy trình cài đặt.",
     i3: "Xác nhận thư mục game rồi bấm “Cài đặt”. Trình cài đặt sẽ tự động tải và cài phiên bản mới nhất.",
     i4: "Khởi động game.",
-    t0: "Mặc định trình cài đặt hiển thị tiếng Hàn. Có thể đổi ngôn ngữ ở mục “언어 / Language” góc trên bên phải cửa sổ.",
+    t0: "Đây là trình cài đặt dành riêng cho tiếng Việt: giao diện hiển thị tiếng Việt, và khi cài đặt, ngôn ngữ của mod sẽ được đặt sang tiếng Việt.",
     t2: "Nếu xuất hiện thông báo “Windows đã bảo vệ PC của bạn”, hãy bấm “Thông tin thêm”, sau đó bấm “Vẫn chạy”. Nếu có thông báo không thể ghi vào thư mục game, hãy bấm chuột phải vào trình cài đặt và chọn “Chạy với tư cách quản trị viên”.",
     hNotes: "Lưu ý",
     hUpdate: "Cập nhật và gỡ cài đặt",
     u1: "Cập nhật: chạy lại trình cài đặt và bấm “Cập nhật”.",
     u2: "Gỡ cài đặt: bấm “Gỡ cài đặt” trong trình cài đặt. Tệp lưu game (save) sẽ không bị xóa.",
     hBefore: "Trước khi bắt đầu",
-    n1: "Mod hỗ trợ tiếng Hàn, tiếng Trung giản thể, tiếng Trung phồn thể và tiếng Nhật, tự động chuyển theo ngôn ngữ của game.",
+    n1: "Mod hỗ trợ tiếng Hàn, tiếng Trung giản thể, tiếng Trung phồn thể, tiếng Nhật và tiếng Việt. Bản Việt hóa của game ghi đè lên mục ngôn ngữ phồn thể, nên trình cài đặt tiếng Việt sẽ cố định ngôn ngữ của mod là tiếng Việt.",
     n2: "Mod có quy mô lớn, dùng chung với các mod khác có thể phát sinh sự cố. Những mod khác được chọn trong trình cài đặt sẽ bị chuyển vào Thùng rác khi cài đặt.",
     n4: "",
     n3: "Nên bắt đầu một ván chơi mới.",
@@ -807,7 +808,14 @@ function apply(lang) {
   document.getElementById("fig").src = src;
   buildTicker(t);
   document.querySelectorAll(".lang button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === lang)));
-  document.getElementById("guideLink").href = lang === "ko" ? "guide/" : "guide/" + lang + "/";
+  // 공략 페이지는 한국어, 간체, 번체, 일본어만 있다.
+  const guide = document.getElementById("guideLink");
+  guide.hidden = !t.navGuide;
+  guide.href = lang === "ko" ? "guide/" : "guide/" + lang + "/";
+  // 베트남어 페이지는 베트남판 설치기를 받게 한다.
+  document.querySelectorAll("a[data-installer]").forEach(a => {
+    a.href = "https://github.com/haryeongseo-mod/HaRyeongSeoEnhanced/releases/latest/download/" + (lang === "vi" ? "HRS-Installer-VI.exe" : "HRS-Installer.exe");
+  });
   if (release) {
     document.getElementById("vol").textContent = "Issue " + release.tag_name;
     document.getElementById("ver").textContent = release.tag_name;
