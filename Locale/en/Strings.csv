@@ -9958,11 +9958,11 @@ PlayerTalent/Desc/825211,,"[결투]
 상대가 마비 3단계이면 암기가 평소처럼 피해를 준다."
 CombatAction/HRS_WL_dragon,,용비천섬
 CombatSkill/Name/HRS_WL_Dragon_1,,용비천섬
-CombatSkill/Desc/HRS_WL_Dragon_1,,용비천섬《흐름을 꼬다》: 축기 2 이상일 때 암기가 변화한다. 기 10을 소모하며 피해 없이 마비 축적치가 1.3배가 된다. 상대가 마비 3단계이면 암기가 평소처럼 피해를 준다.
+CombatSkill/Desc/HRS_WL_Dragon_1,,용비천섬《흐름을 꼬다》: 축기 2 이상일 때 암기가 변화한다. 기 10을 소모하며 피해 없이 마비 축적치가 2배가 된다. 상대가 마비 3단계이면 암기가 평소처럼 피해를 준다.
 CombatSkill/Name/HRS_WL_Dragon_2,,용비천섬
-CombatSkill/Desc/HRS_WL_Dragon_2,,용비천섬《흐름을 꼬다》: 축기 2 이상일 때 암기가 변화한다. 기 10을 소모하며 피해 없이 마비 축적치가 1.6배가 된다. 상대가 마비 3단계이면 암기가 평소처럼 피해를 준다.
+CombatSkill/Desc/HRS_WL_Dragon_2,,용비천섬《흐름을 꼬다》: 축기 2 이상일 때 암기가 변화한다. 기 10을 소모하며 피해 없이 마비 축적치가 3배가 된다. 상대가 마비 3단계이면 암기가 평소처럼 피해를 준다.
 CombatSkill/Name/HRS_WL_Dragon_3,,용비천섬
-CombatSkill/Desc/HRS_WL_Dragon_3,,용비천섬《흐름을 꼬다》: 축기 2 이상일 때 암기가 변화한다. 기 10을 소모하며 피해 없이 마비 축적치가 2배가 된다. 상대가 마비 3단계이면 암기가 평소처럼 피해를 준다.
+CombatSkill/Desc/HRS_WL_Dragon_3,,용비천섬《흐름을 꼬다》: 축기 2 이상일 때 암기가 변화한다. 기 10을 소모하며 피해 없이 마비 축적치가 4배가 된다. 상대가 마비 3단계이면 암기가 평소처럼 피해를 준다.
 CombatSkill/Name/HRS_WL_FinalNangjo,,능조
 CombatSkill/Desc/HRS_WL_FinalNangjo,,능조《은사추격》: 매 회합 큰 피해를 입힌다.
 CombatSkill/Name/HRS_WL_FinalH,,하령서
