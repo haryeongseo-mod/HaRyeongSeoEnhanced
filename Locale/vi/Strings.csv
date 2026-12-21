@@ -3275,7 +3275,7 @@ Vu Linh Giáo ở Miêu Cương toàn là những thuật giết chóc; một v�
 몸은 기억하되 마음이 모르는 상태가 된다.
 사람을 죽이기 위한 무공이 가득한 묘강 무령교에서 어느 무녀가 마음이 여린 자식을 위해 만든 이 무공은 ""죽이지 않고 무인을 죽인다(不殺人而殺武人).""를 표의로 삼는다."
 PlayerTalent/Name/825001,Tiêu Tán Hồn,산혼표
-PlayerTalent/Desc/825001,"[Đấu tay đôi] Khi cảnh giới từ 3 trở lên, ám khí chuyển thành Tiêu Tán Hồn","[결투] 축기가 3 이상일 때, 암기가 산혼표로 변화"
+PlayerTalent/Desc/825001,"[Đấu tay đôi] Khi cảnh giới từ 3 trở lên, ám khí chuyển thành Tiêu Tán Hồn, tiêu hao toàn bộ khí","[결투] 축기가 3 이상일 때, 암기가 산혼표로 변화. 기를 전부 소모한다."
 Character/special901,Lăng Chiếu,능조
 CombatCharacter/Name/special901,Lăng Chiếu,능조
 Character/special902,Lăng Tiêu,능소
@@ -6777,10 +6777,10 @@ Story/D_HRS_Y2M7_1062,"Nhưng cứ thế này mà đi, ngay cả nguyên do cũn
 Story/D_HRS_Y2M7_1063,"Ta biết, sau này gặp lại ta sẽ đích thân tạ lỗi. Trước mắt càng ít người biết ta đi đâu càng tốt.","알아. 나중에 만나면 직접 사과할게.
 지금은 내가 어디로 가는지 아는 사람이 적을수록 좋아."
 CombatSkill/Name/B9001_1,Tiêu Tán Hồn,산혼표
-CombatSkill/Desc/B9001_1,"Phiêu Hồn Tiêu: Khi cảnh giới từ 3 trở lên, ám khí sẽ hóa thành Phiêu Hồn Tiêu. Mục tiêu trúng đòn chắc chắn đánh hụt đòn kế tiếp.","산혼표: 축기가 3이상일 때, 암기가 산혼표로 변화한다.
+CombatSkill/Desc/B9001_1,"Phiêu Hồn Tiêu: Khi cảnh giới từ 3 trở lên, ám khí sẽ hóa thành Phiêu Hồn Tiêu, tiêu hao toàn bộ khí. Mục tiêu trúng đòn chắc chắn đánh hụt đòn kế tiếp.","산혼표: 축기가 3이상일 때, 암기가 산혼표로 변화한다. 기를 전부 소모한다.
 맞은 상대는 다음 일격이 무조건 빗나가게 된다."
 CombatSkill/Name/B9001_Ready,Tiêu Tán Hồn,산혼표
-CombatSkill/Desc/B9001_Ready,"Phiêu Hồn Tiêu: Khi cảnh giới từ 3 trở lên, ám khí sẽ hóa thành Phiêu Hồn Tiêu. Mục tiêu trúng đòn chắc chắn đánh hụt đòn kế tiếp.","산혼표: 축기가 3이상일 때, 암기가 산혼표로 변화한다.
+CombatSkill/Desc/B9001_Ready,"Phiêu Hồn Tiêu: Khi cảnh giới từ 3 trở lên, ám khí sẽ hóa thành Phiêu Hồn Tiêu, tiêu hao toàn bộ khí. Mục tiêu trúng đòn chắc chắn đánh hụt đòn kế tiếp.","산혼표: 축기가 3이상일 때, 암기가 산혼표로 변화한다. 기를 전부 소모한다.
 맞은 상대는 다음 일격이 무조건 빗나가게 된다."
 CombatSkill/Name/D9001_MissedMove,Tiêu Tán Hồn,산혼표
 CombatSkill/Desc/D9001_MissedMove,Phiêu Hồn Tiêu: Mục tiêu trúng đòn chắc chắn đánh hụt đòn kế tiếp.,산혼표: 맞은 상대는 다음 일격이 무조건 빗나가게 된다.
@@ -11685,17 +11685,17 @@ PlayerTalent/Name/825211,Long Phi Thiên Thiểm,용비천섬
 PlayerTalent/Desc/825211,"[Quyết đấu]
 Khi cảnh giới từ 2 trở lên, ám khí biến thành Long Phi Thiên Thiểm.
 Không gây sát thương, tích lũy tê liệt tùy theo cấp.
-Nếu kẻ địch đang ở tầng tê liệt 3, sát thương ám khí tăng gấp đôi.","[결투]
+Nếu kẻ địch đang ở tầng tê liệt 3, ám khí gây sát thương như bình thường.","[결투]
 축기가 2 이상일 때 암기가 용비천섬으로 변화한다.
 피해 없이 등급에 따라 마비를 축적한다.
-상대에게 마비 3단계가 있으면 암기 피해가 2배가 된다."
+상대가 마비 3단계이면 암기가 평소처럼 피해를 준다."
 CombatAction/HRS_WL_dragon,Long Phi Thiên Thiểm,용비천섬
 CombatSkill/Name/HRS_WL_Dragon_1,Long Phi Thiên Thiểm,용비천섬
-CombatSkill/Desc/HRS_WL_Dragon_1,"Long Phi Thiên Thiểm 《Nhiễu Loạn Khí Mạch》: Khi cảnh giới từ 2 trở lên, ám khí sẽ biến đổi. Tiêu hao 10 điểm khí, không gây sát thương và giá trị tích lũy tê liệt tăng gấp 2. Nếu kẻ địch đang ở tầng tê liệt 3, sát thương ám khí tăng gấp đôi.",용비천섬《흐름을 꼬다》: 축기 2 이상일 때 암기가 변화한다. 기 10을 소모하며 피해 없이 마비 축적치가 2배가 된다. 상대에게 마비 3단계가 있으면 암기 피해가 2배가 된다.
+CombatSkill/Desc/HRS_WL_Dragon_1,"Long Phi Thiên Thiểm 《Nhiễu Loạn Khí Mạch》: Khi cảnh giới từ 2 trở lên, ám khí sẽ biến đổi. Tiêu hao 10 điểm khí, không gây sát thương và giá trị tích lũy tê liệt tăng gấp 1.3. Nếu kẻ địch đang ở tầng tê liệt 3, ám khí gây sát thương như bình thường.",용비천섬《흐름을 꼬다》: 축기 2 이상일 때 암기가 변화한다. 기 10을 소모하며 피해 없이 마비 축적치가 1.3배가 된다. 상대가 마비 3단계이면 암기가 평소처럼 피해를 준다.
 CombatSkill/Name/HRS_WL_Dragon_2,Long Phi Thiên Thiểm,용비천섬
-CombatSkill/Desc/HRS_WL_Dragon_2,"Long Phi Thiên Thiểm 《Nhiễu Loạn Khí Mạch》: Khi cảnh giới từ 2 trở lên, ám khí sẽ biến đổi. Tiêu hao 10 điểm khí, không gây sát thương và giá trị tích lũy tê liệt tăng gấp 3. Nếu kẻ địch đang ở tầng tê liệt 3, sát thương ám khí tăng gấp đôi.",용비천섬《흐름을 꼬다》: 축기 2 이상일 때 암기가 변화한다. 기 10을 소모하며 피해 없이 마비 축적치가 3배가 된다. 상대에게 마비 3단계가 있으면 암기 피해가 2배가 된다.
+CombatSkill/Desc/HRS_WL_Dragon_2,"Long Phi Thiên Thiểm 《Nhiễu Loạn Khí Mạch》: Khi cảnh giới từ 2 trở lên, ám khí sẽ biến đổi. Tiêu hao 10 điểm khí, không gây sát thương và giá trị tích lũy tê liệt tăng gấp 1.6. Nếu kẻ địch đang ở tầng tê liệt 3, ám khí gây sát thương như bình thường.",용비천섬《흐름을 꼬다》: 축기 2 이상일 때 암기가 변화한다. 기 10을 소모하며 피해 없이 마비 축적치가 1.6배가 된다. 상대가 마비 3단계이면 암기가 평소처럼 피해를 준다.
 CombatSkill/Name/HRS_WL_Dragon_3,Long Phi Thiên Thiểm,용비천섬
-CombatSkill/Desc/HRS_WL_Dragon_3,"Long Phi Thiên Thiểm 《Nhiễu Loạn Khí Mạch》: Khi cảnh giới từ 2 trở lên, ám khí sẽ biến đổi. Tiêu hao 10 điểm khí, không gây sát thương và giá trị tích lũy tê liệt tăng gấp 4. Nếu kẻ địch đang ở tầng tê liệt 3, sát thương ám khí tăng gấp đôi.",용비천섬《흐름을 꼬다》: 축기 2 이상일 때 암기가 변화한다. 기 10을 소모하며 피해 없이 마비 축적치가 4배가 된다. 상대에게 마비 3단계가 있으면 암기 피해가 2배가 된다.
+CombatSkill/Desc/HRS_WL_Dragon_3,"Long Phi Thiên Thiểm 《Nhiễu Loạn Khí Mạch》: Khi cảnh giới từ 2 trở lên, ám khí sẽ biến đổi. Tiêu hao 10 điểm khí, không gây sát thương và giá trị tích lũy tê liệt tăng gấp 2. Nếu kẻ địch đang ở tầng tê liệt 3, ám khí gây sát thương như bình thường.",용비천섬《흐름을 꼬다》: 축기 2 이상일 때 암기가 변화한다. 기 10을 소모하며 피해 없이 마비 축적치가 2배가 된다. 상대가 마비 3단계이면 암기가 평소처럼 피해를 준다.
 CombatSkill/Name/HRS_WL_FinalNangjo,Lăng Chiếu,능조
 CombatSkill/Desc/HRS_WL_FinalNangjo,Lăng Chiếu 《Ngân Xà Truy Kích》: Mỗi lượt gây lượng lớn sát thương.,능조《은사추격》: 매 회합 큰 피해를 입힌다.
 CombatSkill/Name/HRS_WL_FinalH,Hạ Linh Tê,하령서
@@ -11899,7 +11899,7 @@ Book/Desc/825205,"Cấm thuật bí truyền được giáo Vu Linh Miêu Cươn
 Cuốn bí kíp này vốn tuyệt đối không nên rơi vào tay ngươi, nhưng Hạ Linh Hy đã tức đến hồ đồ vì thái độ của ngươi, vậy mà lại giao nó cho ngươi.
 Dù mang danh cấm thuật bí truyền, thực chất nó lấy nghi thức tế lễ làm gốc, phần liên quan đến võ công chẳng có bao nhiêu, lại hoàn toàn không có hiệu quả thực tế.
 Trong sách dựa theo truyền thuyết cổ xưa về thủy tổ Miêu tộc Xi Vưu xua quỷ gọi sương, chinh chiến bốn phương, rồi gượng ép lồng chú thuật và các bước nghi lễ vào phép vận khí thổ nạp. So với bí kíp võ học, nó giống một bộ điển tịch lễ nghi hơn.","묘강 무령교에 전해지는 비전 비술.
-당신에게는 절대 넘어가서는 안 되는 비급이지만, 하령서는 당신의 태도에 석이 나가 이걸 넘겨버렸다.
+당신에게는 절대 넘어가서는 안 되는 비급이지만, 하령서는 당신의 태도에 넋이 나가 이걸 넘겨 버렸다.
 비전 비술이라고는 하지만 그 기본은 제사의 절차이며 무공에 관한 건 몇 장 되지 않고, 실효성도 없다.
 묘족이 시조로 모시는 치우가 귀신을 부리고 안개를 일으켜 싸웠다는 옛이야기를 따라, 주술과 의식의 순서를 무공의 호흡에 겹쳐 적어 두었을 뿐인 의례서에 가깝다."
 Story/M_Add_Book_825205,Nhận được 《Xi Vưu Quỷ Hàng》,《치우귀강》획득
@@ -11974,6 +11974,9 @@ thanh kiếm này liền trở thành chứng nhân cho mối tình vĩnh hằng
 그는 이 단검을 버리고 다시 진실을 어둠 속에 묻으니,
 이는 영원한 사랑의 증거다."
 Story/M_Add_Special_825212,Nhận được Tiểu kiếm sắt đen,흑철소검 획득
+UpgradeItemRelationDesc/HRS_WL_Sword,"Xúc xắc+{0:N0}
+Phòng thủ {1:N0}","주사위+{0:N0}
+방어력 {1:N0}"
 Equip/Name/Melee_825212,Tiểu kiếm sắt đen,흑철소검
 Equip/Desc/Melee_825212,"Đoản kiếm Hắc Lân Xà Vương bỏ lại dưới đáy Vạn Độc Trì.
 Năm xưa, hắn từng nâng thanh kiếm này vì người mình yêu.
@@ -11989,13 +11992,13 @@ thanh kiếm này liền trở thành chứng nhân cho mối tình vĩnh hằng
 PlayerTalent/Name/825213,Vạn Độc Bất Xâm,만독불침
 PlayerTalent/Desc/825213,"[Quyết đấu]
 Miễn nhiễm tích tụ độc khí và trạng thái trúng độc.
-Đối thủ trúng độc sẽ chịu độc thương dựa theo tỷ lệ thể lực tối đa.","[결투]
+Đối thủ trúng độc tầng 1, 2 sẽ chịu độc thương dựa theo tỷ lệ thể lực tối đa.","[결투]
 독 축적과 중독 상태에 면역이 된다.
-중독된 상대는 최대 체력에 비례한 독 피해를 입는다."
+중독 1, 2단계인 상대는 최대 체력에 비례한 독 피해를 입는다."
 CombatSkill/Name/HRS_WL_Goldblood_1,Vạn Độc Bất Xâm,만독불침
 CombatSkill/Desc/HRS_WL_Goldblood_1,"Long Huyết Vàng 《Vạn Độc Bất Xâm》: Miễn nhiễm tích tụ độc khí và trạng thái trúng độc.
-Long Huyết Vàng: Khi đối thủ trúng độc, sẽ chịu độc thương dựa theo tỷ lệ thể lực tối đa thay vì thể lực hiện tại.","금룡혈《만독불침》: 독 축적과 중독 상태에 면역이 된다.
-금룡혈: 상대가 중독되면 현재 체력이 아닌 최대 체력에 비례한 독 피해를 입는다."
+Long Huyết Vàng: Khi đối thủ trúng độc tầng 1, 2, sẽ chịu độc thương dựa theo tỷ lệ thể lực tối đa thay vì thể lực hiện tại.","금룡혈《만독불침》: 독 축적과 중독 상태에 면역이 된다.
+금룡혈: 상대가 중독 1, 2단계이면 현재 체력이 아닌 최대 체력에 비례한 독 피해를 입는다."
 Story/O_HRS_WL_TRAIN2_FIGHT,Vẫn phải đánh thôi.,그래도 싸운다.
 Story/O_HRS_WL_TRAIN2_BACK,Tạm thời lui tránh.,한 번 물러난다.
 Story/O_HRS_WL_TRAIN3_LEAVE,Nhân cơ hội cuối cùng rời khỏi Vu Linh Giáo.,"지금이 아무래도 마지막 기회니, 무령교를 떠난다."
@@ -15821,7 +15824,7 @@ Mang gương mặt này sống đến giờ, ngươi tưởng là chuyện đùa
 이 얼굴로 지금까지 살아남은 게 장난으로 보이십니까?"
 Story/D_HRS_WL_FINALE_0094,"Lảm nhảm gì đó～ Xấu xí chẳng khác gì củ nhân sâm già trăm năm～
 Cho dù ngươi thật sự sống cả trăm năm～ trước mặt ta vẫn chẳng đáng kể～","뭐라니~ 백 년 묵은 산삼처럼 못생긴 게~
-네가 백 년을 묵었어도~ 나한텐 잽도 안 돼~"
+네가 백 년을 묵었어도~ 나한텐 상대도 안 돼~"
 Story/D_HRS_WL_FINALE_0095,"Được rồi, bớt luyên thuyên đi. Đưa chén rượu đây, cạn sạch rồi.","거참, 헛소리 말고 잔이나 받으슈. 비었으니."
 Story/D_HRS_WL_FINALE_0096,Nhưng nhìn bộ dạng ngươi thế này～ chuyện đẹp xấu dường như cũng chẳng còn ý nghĩa gì nữa rồi～,그래도 널 보니~ 미추라는 게 참 의미가 없는 거 같구나~
 Story/D_HRS_WL_FINALE_0097,"Cha ta trước kia vẫn thường nói, thứ không đẹp thì chẳng có giá trị～
@@ -19870,10 +19873,10 @@ CombatSkill/Name/HRS_WL_VenomMeridian_3,Xà độc xâm mạch,사독침맥
 CombatSkill/Desc/HRS_WL_VenomMeridian_3,"Độc tố và tê liệt men theo kinh mạch đối thủ, ăn sâu xâm thực, tăng lượng tích lũy độc và tê liệt.",독과 마비가 상대의 경맥을 타고 더욱 깊이 침투한다. 독·마비 축적량이 증가한다.
 PlayerTalent/Name/825218,Ngân Xà Khí Phược,은사기박
 PlayerTalent/Desc/825218,"[Quyết đấu]
-Nếu đối thủ bị tê liệt từ LV1 trở lên, ám khí đánh trúng sẽ không kích hoạt tuyệt chiêu.","[결투]
-상대방에게 마비가 LV1이상 걸려있다면 암기 명중시 절초가 발동하지 않음."
+Nếu đối thủ bị tê liệt từ LV2 trở lên, ám khí đánh trúng sẽ không kích hoạt tuyệt chiêu.","[결투]
+상대방에게 마비가 LV2이상 걸려있다면 암기 명중시 절초가 발동하지 않음."
 CombatSkill/Name/HRS_WL_SilverBind_1,Ngân Xà Khí Phược,은사기박
-CombatSkill/Desc/HRS_WL_SilverBind_1,"Nếu đối thủ bị tê liệt từ LV1 trở lên, ám khí đánh trúng sẽ không kích hoạt tuyệt chiêu.",상대방에게 마비가 LV1 이상 걸려 있다면 암기 명중 시 절초가 발동하지 않음.
+CombatSkill/Desc/HRS_WL_SilverBind_1,"Nếu đối thủ bị tê liệt từ LV2 trở lên, ám khí đánh trúng sẽ không kích hoạt tuyệt chiêu.",상대방에게 마비가 LV2 이상 걸려 있다면 암기 명중 시 절초가 발동하지 않음.
 CombatSkill/Name/HRS_WulingPoison_1,Độc thuật Giáo Vu Linh,무령교독술
 CombatSkill/Desc/HRS_WulingPoison_1,Giá trị tích lũy độc và tê liệt +2,독 및 마비 축적치 +2
 CombatSkill/Name/HRS_WulingPoison_2,Độc thuật Giáo Vu Linh,무령교독술
@@ -26687,12 +26690,15 @@ Story/N_HRS_Y4D_RETIRE_006,"Hạ Linh Hy lặng lẽ nhìn ngươi như vậy, �
 PlayerTalent/Name/825219,Sương mù Xi Vưu,치우무
 PlayerTalent/Desc/825219,"[Quyết đấu]
 Khi cảnh giới từ 2 trở lên, Bị đánh biến thành Sương mù Xi Vưu","[결투]
-축기가 2 이상일 때, 맞을 준비가 치우무로 변화"
+축기가 2 이상일 때, 맞을 준비가 [치우무]로 변화"
 CombatSkill/Name/HRS_WL_ChiyouFog_1,Sương mù Xi Vưu,치우무
-CombatSkill/Desc/HRS_WL_ChiyouFog_1,"Khi cảnh giới từ 2 trở lên, Bị đánh biến thành Sương mù Xi Vưu. Tiêu hao 20 khí lực, tăng mạnh khả năng né tránh công kích, đồng thời trong trận chiến này giảm 30 kháng độc và 30 kháng tê của đối thủ (có thể cộng dồn). Sau khi đối thủ đánh trúng, khôi phục nguyên trạng.","축기가 2 이상일 때, 맞을 준비가 치우무로 변화한다. 기력 20을 소모하며 공격을 높은 확률로 회피하고, 이번 전투 동안 상대의 항독, 항마를 30 깎는다(누적 가능). 상대가 공격에 성공하면 원래대로 돌아온다."
+CombatSkill/Desc/HRS_WL_ChiyouFog_1,"Khi cảnh giới từ 2 trở lên, Bị đánh biến thành Sương mù Xi Vưu. Tiêu hao 20 khí lực, có 50% khả năng né tránh công kích, đồng thời trong trận chiến này giảm 30 kháng độc và 30 kháng tê của đối thủ (có thể cộng dồn). Sau khi đối thủ đánh trúng, khôi phục nguyên trạng.","치우무: 축기가 2 이상일 때, 맞을 준비가 [치우무]로 변화한다.
+기력 20을 소모하며, 그 회합 상대의 찌르기·암기·절초를 50% 확률로 회피한다.
+이번 전투 동안 상대의 항독·항마를 30 깎는다(누적 가능).
+상대의 공격이 적중하면 깎인 항독·항마가 원래대로 돌아온다."
 CombatAction/HRS_WL_chiyou,Sương mù Xi Vưu,치우무
 CombatSkill/Name/HRS_WL_ChiyouFogDebuff,Sương mù Xi Vưu,치우무
-CombatSkill/Desc/HRS_WL_ChiyouFogDebuff,"Bị bao phủ trong Sương mù Xi Vưu, kháng độc và kháng tê đã giảm. Sau khi đánh trúng, khôi phục nguyên trạng.",치우무의 안개에 휩싸여 항독·항마가 깎였다. 공격에 성공하면 원래대로 돌아온다.
+CombatSkill/Desc/HRS_WL_ChiyouFogDebuff,"Bị bao phủ trong Sương mù Xi Vưu, kháng độc và kháng tê đã giảm. Sau khi đánh trúng, khôi phục nguyên trạng.",치우무의 안개에 휩싸여 항독·항마가 깎였다. 공격이 적중하면 원래대로 돌아온다.
 Story/D_HRS_Y3_MANSU_001,"Linh Hy, bên này.",령서야. 이쪽이야.
 Story/D_HRS_Y3_MANSU_002,......,……
 Story/D_HRS_Y3_MANSU_003,Thì ra là vậy…… vị này chính là……,그렇군…… 이분께서……
