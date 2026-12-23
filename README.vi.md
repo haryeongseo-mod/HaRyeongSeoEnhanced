@@ -31,7 +31,7 @@ Nếu xuất hiện thông báo "Windows đã bảo vệ PC của bạn", hãy b
 
 ## Cập nhật và gỡ cài đặt
 
-- Cập nhật: chạy lại trình cài đặt và bấm "Cập nhật". Nếu trình cài đặt của bạn được tải về trước bản v1.3.0, hãy tải lại trình cài đặt mới một lần.
+- Cập nhật: chạy lại trình cài đặt và bấm "Cập nhật". Trình cài đặt tải về trước bản v1.3.0 vẫn dùng được, nhưng bạn nên tải lại vì trình cài đặt mới chỉ tải những tệp đã thay đổi.
 - Gỡ cài đặt: bấm "Gỡ cài đặt" trong trình cài đặt. Tệp lưu game (save) sẽ không bị xóa.
 
 ## Ngôn ngữ khác
