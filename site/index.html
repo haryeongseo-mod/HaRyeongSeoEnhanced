@@ -317,13 +317,13 @@
       <span class="top"><span class="label pick" data-i18n="recommended">권장</span><span class="label">EXE</span></span>
       <span class="name" data-i18n="entInstaller">인스톨러 사용</span>
       <span class="go">↓</span>
-      <p data-i18n="dlInstallerSub">실행하면 최신 버전을 내려받아 설치합니다. 다음부터는 다시 실행하기만 하면 업데이트됩니다.</p>
+      <p data-i18n="dlInstallerSub">실행하면 최신 버전을 내려받아 설치합니다. 다음부터는 다시 실행하기만 하면 업데이트됩니다. 인터넷이 느려도 나눠서 받고, 끊기면 이어받습니다. v1.3.0보다 먼저 받아 둔 설치기는 한 번 새로 받아 주세요.</p>
     </a>
     <a class="entry" href="https://github.com/haryeongseo-mod/HaRyeongSeoEnhanced/releases/latest/download/HaRyeongSeoEnhanced.zip">
       <span class="top"><span class="label" data-i18n="fullFiles">전체 파일</span><span class="label">ZIP<span id="zipsize"></span></span></span>
       <span class="name" data-i18n="entZip">zip 파일 받기</span>
       <span class="go">↓</span>
-      <p data-i18n="zipDesc">인터넷이 느리거나 설치기가 내려받지 못할 때 씁니다. 모두 푼 다음 안의 「하령서 모드 설치기.exe」를 실행하세요.</p>
+      <p data-i18n="zipDesc">설치기가 내려받지 못할 때 씁니다. 모두 푼 다음 안의 「하령서 모드 설치기.exe」를 실행하세요.</p>
     </a>
     <div class="more">
       <a class="link" href="https://github.com/haryeongseo-mod/HaRyeongSeoEnhanced/releases" data-i18n="allReleases">이전 버전</a>
@@ -476,11 +476,11 @@ const T = {
     released: "배포",
     hDownload: "내려받기",
     recommended: "권장",
-    dlInstallerSub: "실행하면 최신 버전을 내려받아 설치합니다. 다음부터는 다시 실행하기만 하면 업데이트됩니다.",
+    dlInstallerSub: "실행하면 최신 버전을 내려받아 설치합니다. 다음부터는 다시 실행하기만 하면 업데이트됩니다. 인터넷이 느려도 나눠서 받고, 끊기면 이어받습니다. v1.3.0보다 먼저 받아 둔 설치기는 한 번 새로 받아 주세요.",
     entInstaller: "인스톨러 사용",
     entZip: "zip 파일 받기",
     fullFiles: "전체 파일",
-    zipDesc: "인터넷이 느리거나 설치기가 내려받지 못할 때 씁니다. 모두 푼 다음 안의 「하령서 모드 설치기.exe」를 실행하세요.",
+    zipDesc: "설치기가 내려받지 못할 때 씁니다. 모두 푼 다음 안의 「하령서 모드 설치기.exe」를 실행하세요.",
     allReleases: "이전 버전",
     notes: "이번 버전에서 바뀐 점",
     hFeatures: "모드 내용",
@@ -653,11 +653,11 @@ const T = {
     released: "公開",
     hDownload: "ダウンロード",
     recommended: "おすすめ",
-    dlInstallerSub: "実行すると最新版をダウンロードしてインストールします。次回からはもう一度実行するだけでアップデートできます。",
+    dlInstallerSub: "実行すると最新版をダウンロードしてインストールします。次回からはもう一度実行するだけでアップデートできます。回線が遅くても分割してダウンロードし、途中で切れても続きから再開します。v1.3.0より前に入手したインストーラーは、一度新しくダウンロードし直してください。",
     entInstaller: "インストーラーを使う",
     entZip: "zipファイルを入手",
     fullFiles: "全ファイル",
-    zipDesc: "回線が遅い場合やインストーラーがダウンロードできない場合に使います。すべて展開してから、中の「하령서 모드 설치기.exe」を実行してください。",
+    zipDesc: "インストーラーがダウンロードできない場合に使います。すべて展開してから、中の「하령서 모드 설치기.exe」を実行してください。",
     allReleases: "以前のバージョン",
     notes: "このバージョンの変更点（韓国語）",
     hFeatures: "MODの内容",
@@ -713,11 +713,11 @@ const T = {
     released: "Phát hành",
     hDownload: "Tải về",
     recommended: "Khuyên dùng",
-    dlInstallerSub: "Chạy lên sẽ tự động tải và cài phiên bản mới nhất. Từ lần sau chỉ cần chạy lại là được cập nhật.",
+    dlInstallerSub: "Chạy lên sẽ tự động tải và cài phiên bản mới nhất. Từ lần sau chỉ cần chạy lại là được cập nhật. Mạng chậm vẫn dùng được: tệp được tải theo từng phần, bị ngắt giữa chừng thì tải tiếp. Nếu trình cài đặt của bạn được tải về trước bản v1.3.0, hãy tải lại trình cài đặt mới một lần.",
     entInstaller: "Dùng trình cài đặt",
     entZip: "Tải tệp zip",
     fullFiles: "Toàn bộ tệp",
-    zipDesc: "Dùng khi mạng chậm hoặc trình cài đặt không tải được. Hãy giải nén toàn bộ rồi chạy “하령서 모드 설치기.exe” bên trong. Cách này không tự đặt ngôn ngữ của mod; sau khi chạy game một lần, hãy mở <code>BepInEx\\config\\hrs.modlocale.cfg</code> và sửa thành <code>Language = vi</code>.",
+    zipDesc: "Dùng khi trình cài đặt không tải được. Hãy giải nén toàn bộ rồi chạy “하령서 모드 설치기.exe” bên trong. Cách này không tự đặt ngôn ngữ của mod; sau khi chạy game một lần, hãy mở <code>BepInEx\\config\\hrs.modlocale.cfg</code> và sửa thành <code>Language = vi</code>.",
     allReleases: "Các phiên bản cũ",
     notes: "Nội dung thay đổi của phiên bản này (tiếng Hàn)",
     hFeatures: "Nội dung mod",

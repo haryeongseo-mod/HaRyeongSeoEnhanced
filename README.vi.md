@@ -25,13 +25,13 @@ Mod làm phong phú thêm câu chuyện của Hạ Linh Tê.
 
 Đây là trình cài đặt dành riêng cho tiếng Việt: giao diện hiển thị tiếng Việt, và khi cài đặt, ngôn ngữ của mod sẽ được đặt sang tiếng Việt (`Language = vi` trong `BepInEx\config\hrs.modlocale.cfg`). Bản Việt hóa của game ghi đè lên mục ngôn ngữ phồn thể, nên mod không tự nhận ra tiếng Việt.
 
-Nếu mạng chậm hoặc trình cài đặt không tải được, hãy tải `HaRyeongSeoEnhanced.zip` ở cùng trang, **giải nén toàn bộ** rồi chạy "하령서 모드 설치기.exe" bên trong. Cách này không tự đặt ngôn ngữ của mod; sau khi chạy game một lần, hãy mở `BepInEx\config\hrs.modlocale.cfg` và sửa thành `Language = vi`.
+Nếu trình cài đặt không tải được, hãy tải `HaRyeongSeoEnhanced.zip` ở cùng trang, **giải nén toàn bộ** rồi chạy "하령서 모드 설치기.exe" bên trong. Cách này không tự đặt ngôn ngữ của mod; sau khi chạy game một lần, hãy mở `BepInEx\config\hrs.modlocale.cfg` và sửa thành `Language = vi`.
 
 Nếu xuất hiện thông báo "Windows đã bảo vệ PC của bạn", hãy bấm "Thông tin thêm", sau đó bấm "Vẫn chạy". Nếu có thông báo không thể ghi vào thư mục game, hãy bấm chuột phải vào trình cài đặt và chọn "Chạy với tư cách quản trị viên".
 
 ## Cập nhật và gỡ cài đặt
 
-- Cập nhật: chạy lại trình cài đặt và bấm "Cập nhật".
+- Cập nhật: chạy lại trình cài đặt và bấm "Cập nhật". Nếu trình cài đặt của bạn được tải về trước bản v1.3.0, hãy tải lại trình cài đặt mới một lần.
 - Gỡ cài đặt: bấm "Gỡ cài đặt" trong trình cài đặt. Tệp lưu game (save) sẽ không bị xóa.
 
 ## Ngôn ngữ khác
