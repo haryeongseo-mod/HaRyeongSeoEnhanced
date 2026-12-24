@@ -15,6 +15,12 @@ The mod text is written in Korean. Each folder here holds the translation for on
   Fill in only the `translation` column. Do not change `key`. `korean` is the original for reference.
 - `LuaText.csv`: names and a few short messages written directly in the story scripts. Columns are `korean`, `translation`.
   Some entries are a name and a title joined by a comma, such as `이령,금섬낭자`. Keep the comma in the translation.
+- `ja/Ruby.csv`: furigana for names and terms. Columns are `word`, `reading`, `korean`.
+  Write plain text in `Strings.csv`. When the Japanese patch shows furigana, the mod adds the readings by itself,
+  first from this file, then from the reading list of the Japanese patch. So only words which that list does not have,
+  or reads differently, need a row here. A reading of `-` leaves the word without furigana.
+  If a word ends in kana, give the reading of the kanji only, such as `狼狽え` and `うろた`.
+  The same rows give the readings under the speaker names.
 
 An empty `translation` cell shows the Korean original, so a partial translation works.
 
