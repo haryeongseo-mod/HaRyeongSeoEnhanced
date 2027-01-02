@@ -23755,7 +23755,7 @@ Story/D_HRS_Y4_OUTER_DREAM_013,"Đáng chết, bởi vậy ta mới ghét cổ H
 Story/T_HRS_Y4_OUTER_DREAM_014,"Ta không muốn…… chết……",죽고…… 싶지…… 않아……
 Story/D_HRS_Y4_OUTER_DREAM_015,{size=50}Câm miệng!!!{/size},{size=50}닥쳐!!{/size}
 Story/T_HRS_Y4_OUTER_DREAM_016,"Ta không muốn…… chết……",죽고 싶지…… 않아……
-Story/D_HRS_Y4_OUTER_DREAM_017,Đáng lẽ ngươi phải chết từ hôm đó rồi! Ngươi vốn không nên sống sót!,"{size=40}닥쳐, 닥쳐!! 닥치란 말이야!{/size}"
+Story/D_HRS_Y4_OUTER_DREAM_017,"{size=40}Câm miệng, câm miệng!!! Câm miệng cho ta!!{/size}","{size=40}닥쳐, 닥쳐!! 닥치란 말이야!{/size}"
 Story/D_HRS_Y4_OUTER_DREAM_018,Đáng lẽ ngươi phải chết từ hôm đó rồi! Ngươi vốn không nên sống sót!,넌 그날 죽었어야 했어! 살아서는 안 됐단 말이다!
 Story/D_HRS_Y4_OUTER_DREAM_019,{size=24}Ta muốn sống…… không muốn chết……{/size},{size=24}살고 싶어…… 죽고 싶지……{/size}
 Story/D_HRS_Y4_OUTER_DREAM_020,"{size=24}……không muốn……{/size}",{size=24}않아……{/size}
@@ -26689,10 +26689,10 @@ Story/N_HRS_Y4D_RETIRE_006,"Hạ Linh Tê lặng lẽ nhìn ngươi như vậy, 
 조용한 땅에 작은 집을 짓고 마침내 뿌리를 내리고 평생을 살았다."
 PlayerTalent/Name/825219,Sương mù Xi Vưu,치우무
 PlayerTalent/Desc/825219,"[Quyết đấu]
-Khi cảnh giới từ 2 trở lên, Bị đánh biến thành [Xi Vưu Vụ]","[결투]
+Khi cảnh giới từ 2 trở lên, Bị đánh biến thành [Sương mù Xi Vưu]","[결투]
 축기가 2 이상일 때, 맞을 준비가 [치우무]로 변화"
 CombatSkill/Name/HRS_WL_ChiyouFog_1,Sương mù Xi Vưu,치우무
-CombatSkill/Desc/HRS_WL_ChiyouFog_1,"Xi Vưu Vụ: Khi cảnh giới từ 2 trở lên, Bị đánh biến thành [Xi Vưu Vụ].
+CombatSkill/Desc/HRS_WL_ChiyouFog_1,"Sương mù Xi Vưu: Khi cảnh giới từ 2 trở lên, Bị đánh biến thành [Sương mù Xi Vưu].
 Tiêu hao 20 khí lực, trong lượt đó có 50% né đòn đâm, ám khí và tuyệt chiêu của đối thủ.
 Trong trận này, giảm 30 kháng độc và kháng tê của đối thủ (có thể cộng dồn).
 Khi đòn của đối thủ đánh trúng, kháng độc và kháng tê đã giảm sẽ khôi phục.","치우무: 축기가 2 이상일 때, 맞을 준비가 [치우무]로 변화한다.
