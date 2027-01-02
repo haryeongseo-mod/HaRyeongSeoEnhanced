@@ -2,7 +2,7 @@
 
 ![하령서 비공식 업데이트 모드](site/readme-banner.ko.jpg)
 
-**한국어** | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md)
+**한국어** | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md)| [Tiếng Việt](README.vi.md)
 
 하령서의 이야기를 더 풍부하게 하는 모드입니다.
 활협전은 Obb Studio의 게임이며, 이 모드는 공식이 아닌 비공식 팬 모드임을 밝힙니다.
